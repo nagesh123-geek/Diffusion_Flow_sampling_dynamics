@@ -160,7 +160,7 @@ This enables a comparative investigation of the dependence of generative samplin
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Diffusion_Flow_sampling_dynamics.git
+git clone https://github.com/nagesh123-geek/Diffusion_Flow_sampling_dynamics.git
 cd Diffusion_Flow_sampling_dynamics
 ```
 
